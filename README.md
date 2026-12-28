@@ -74,3 +74,8 @@ make assistant   # Assistant API on :8001
 make ui          # Streamlit UI on :8501
 make cli         # CLI chat
 ```
+
+
+## Credits
+
+BPM and key data provided by [GetSongBPM](https://getsongbpm.com).
